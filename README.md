@@ -62,3 +62,4 @@ Set your project properties to match your footage before importing a single clip
 Magix Movie Studio 2026 Platinum Full is a product of Magix Software GmbH. All product names and trademarks mentioned belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:348272365e -->
+
